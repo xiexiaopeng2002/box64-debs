@@ -1,21 +1,4 @@
 Package: box64
-Version: 0.4.5+20261122.1360c96-1
-Architecture: arm64
-Maintainer: root@runnervm0cesr
-Installed-Size: 44744
-Conflicts: qemu-user-static
-Provides: box64
-Filename: ./box64_0.4.5+20261122.1360c96-1_arm64.deb
-Size: 9925166
-MD5sum: a0cec62fa5ef4c24f4f5cf595c5ec4d9
-SHA1: 6acc5acc0c0cd47a2cd4d64e6e21de205d97f27a
-SHA256: 65120448cccf2f41fd6e5746cedb118d316e5b25a0869d3c5414e4c787be8a28
-Section: utils
-Priority: extra
-Description: Box64 lets you run x86_64 Linux programs (such as games) on non-x86_64 Linux systems, like ARM (host system needs to be 64bit little-endian)
- Box64 lets you run x86_64 Linux programs (such as games) on non-x86_64 Linux systems, like ARM (host system needs to be 64bit little-endian)
-
-Package: box64
 Version: 0.4.5+20261129.b0a203e-1
 Architecture: arm64
 Maintainer: root@runnervmh1xon
@@ -27,6 +10,23 @@ Size: 9930028
 MD5sum: ce16aca1013d1e458827bcbc0d64b8a4
 SHA1: 6931bfae04bf6936f8f81d9ae519ff7f92d2cd37
 SHA256: f3cf4c9185f8745b47775e63f5bef2ee2ad4ff606005fedaa04bc33cb0a310ad
+Section: utils
+Priority: extra
+Description: Box64 lets you run x86_64 Linux programs (such as games) on non-x86_64 Linux systems, like ARM (host system needs to be 64bit little-endian)
+ Box64 lets you run x86_64 Linux programs (such as games) on non-x86_64 Linux systems, like ARM (host system needs to be 64bit little-endian)
+
+Package: box64
+Version: 0.4.5+20261204.76a690c-1
+Architecture: arm64
+Maintainer: root@runnervm5lcap
+Installed-Size: 44740
+Conflicts: qemu-user-static
+Provides: box64
+Filename: ./box64_0.4.5+20261204.76a690c-1_arm64.deb
+Size: 9917082
+MD5sum: 0858e19be009a4b27176068186de2398
+SHA1: a7bafd85b8ed36a419a6bf875f9243c9eba6d8d6
+SHA256: 0df7bc9db57f44cd9881237987ff676e4018acecc8951cd27e769e08fb060cab
 Section: utils
 Priority: extra
 Description: Box64 lets you run x86_64 Linux programs (such as games) on non-x86_64 Linux systems, like ARM (host system needs to be 64bit little-endian)
